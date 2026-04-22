@@ -222,8 +222,8 @@ export default function App() {
 
       {/* 1. TOP BANNER */}
       <div className="w-full bg-primary text-white py-2 flex items-center justify-center top-0 z-50 relative">
-        <p className="text-sm font-mono tracking-widest uppercase text-accent font-medium">
-          Attention: High School & Collegiate Student-Athletes
+        <p className="text-sm font-mono tracking-widest uppercase text-accent font-medium text-center px-4">
+          Attention: Parents & Ambitious Student-Athletes
         </p>
       </div>
 
@@ -233,10 +233,10 @@ export default function App() {
         
         <div className="max-w-4xl mx-auto flex flex-col items-center relative z-10 w-full">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-primary leading-[1.1] mb-6 hero-text-anim max-w-5xl mx-auto">
-            Develop the elite mental edge to <span className="font-serif italic font-normal">dominate your game in 90 days.</span>
+            The elite mental edge for student-athletes to <span className="font-serif italic font-normal">dominate the game in 90 days.</span>
           </h1>
           <p className="text-lg md:text-xl text-secondary max-w-2xl mx-auto mb-12 hero-text-anim font-medium">
-            Overcome pressure, break through limiting beliefs, and step into an unstoppable growth-oriented leadership perspective.
+            We help athletes overcome performance pressure, break through limiting beliefs, and build an unstoppable, growth-oriented mindset.
           </p>
           
           {/* VIDEO CONTAINER */}
@@ -264,31 +264,31 @@ export default function App() {
         </div>
       </section>
 
-      {/* NEW GALLERY SECTION TO SHOWCASE KENNY IN ACTION */}
-      <section className="py-24 bg-primary text-white relative z-10 px-6 overflow-hidden">
-        <div className="max-w-7xl mx-auto text-center card-container relative z-10">
-          <h2 className="text-4xl md:text-6xl font-bold font-serif italic mb-4 fade-up">Performance in Action.</h2>
-          <p className="text-white/60 mb-16 uppercase tracking-widest font-mono text-sm fade-up">The Environment of Excellence</p>
+      {/* AS SEEN ON SECTION */}
+      <section className="py-12 bg-background border-t border-primary/5 relative z-10 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-6 fade-up mb-8">
+          <p className="text-center text-sm font-mono tracking-widest uppercase text-secondary">As Seen On</p>
+        </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-             <div className="rounded-[2.5rem] overflow-hidden group hover:scale-[1.02] transition-transform duration-500 shadow-[0_20px_50px_-15px_rgba(0,0,0,0.5)] card-stagger border border-white/10 relative">
-                <img src="/3W7A0245.JPG-1.webp" alt="Kenny Coaching" className="w-full h-full object-cover aspect-[4/5] opacity-70 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0 duration-500" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-8 flex flex-col justify-end text-left">
-                  <h3 className="text-xl font-bold font-serif italic">Court Vision</h3>
+        {/* Marquee Container */}
+        <div className="relative flex overflow-hidden w-full group fade-up">
+          <div className="flex w-max animate-marquee opacity-60 grayscale transition-all duration-500 group-hover:opacity-100 group-hover:grayscale-0">
+            
+            {[...Array(2)].map((_, i) => (
+              <div key={i} className="flex items-center justify-center gap-x-16 md:gap-x-24 px-8 md:px-12">
+                <span className="font-serif font-bold text-xl md:text-2xl tracking-tighter whitespace-nowrap">Los Angeles Tribune</span>
+                <span className="font-sans font-black text-xl md:text-2xl italic tracking-tight whitespace-nowrap">iHeart RADIO</span>
+                <span className="font-serif font-bold text-xl md:text-2xl uppercase tracking-widest whitespace-nowrap">Shoutout Atlanta</span>
+                <span className="font-sans font-bold text-xl md:text-2xl tracking-tight whitespace-nowrap">gettyimages</span>
+                <span className="font-sans font-black text-xl md:text-2xl lowercase tracking-tighter whitespace-nowrap">rollingout</span>
+                <span className="font-sans font-light text-xl md:text-2xl tracking-widest uppercase whitespace-nowrap">CanvasRebel</span>
+                <div className="flex flex-col items-center leading-none whitespace-nowrap">
+                  <span className="font-sans font-black text-lg md:text-xl tracking-widest uppercase">Coach</span>
+                  <span className="font-sans text-[10px] md:text-xs tracking-widest uppercase bg-primary text-background px-1 mt-0.5 rounded-sm">Foundation</span>
                 </div>
-             </div>
-             <div className="rounded-[2.5rem] overflow-hidden group hover:scale-[1.02] transition-transform duration-500 shadow-[0_20px_50px_-15px_rgba(0,0,0,0.5)] md:translate-y-12 card-stagger border border-white/10 relative">
-                <img src="/DSC02970.jpg-1.webp" alt="Kenny Coaching" className="w-full h-full object-cover aspect-[4/5] opacity-70 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0 duration-500" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-8 flex flex-col justify-end text-left">
-                  <h3 className="text-xl font-bold font-serif italic">Mental Reps</h3>
-                </div>
-             </div>
-             <div className="rounded-[2.5rem] overflow-hidden group hover:scale-[1.02] transition-transform duration-500 shadow-[0_20px_50px_-15px_rgba(0,0,0,0.5)] card-stagger border border-white/10 relative">
-                <img src="/125-1.webp" alt="Kenny Coaching" className="w-full h-full object-cover aspect-[4/5] opacity-70 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0 duration-500" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-8 flex flex-col justify-end text-left">
-                  <h3 className="text-xl font-bold font-serif italic">Execution</h3>
-                </div>
-             </div>
+              </div>
+            ))}
+            
           </div>
         </div>
       </section>
@@ -307,10 +307,10 @@ export default function App() {
               <div className="flex text-accent mb-6">
                 {[...Array(5)].map((_, i) => <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>)}
               </div>
-              <p className="text-primary italic mb-6 text-lg">"Kenny’s guidance goes beyond sports. He helped me develop leadership skills, confidence, and a stronger mindset that I now use in every area of my life. Highly recommend."</p>
+              <p className="text-primary italic mb-6 text-lg">"Kenny’s guidance goes beyond sports. He helped me develop leadership skills, confidence, and a stronger mindset that I now use in every area of my life. Highly recommend for any student-athlete serious about growth."</p>
               <div>
                 <p className="font-bold">David Thompson</p>
-                <p className="text-sm text-secondary font-mono">Student-Athlete</p>
+                <p className="text-sm text-secondary font-mono">Student Athlete</p>
               </div>
             </div>
             
@@ -319,10 +319,10 @@ export default function App() {
               <div className="flex text-accent mb-6">
                 {[...Array(5)].map((_, i) => <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>)}
               </div>
-              <p className="text-primary italic mb-6 text-lg">"Kenny completely changed the way I approach both academics and athletics. I feel more confident under pressure & better prepared to handle challenges. A game-changer."</p>
+              <p className="text-primary italic mb-6 text-lg">"Working with Kenny helped me build mental discipline and stay focused on my goals. I’ve seen a huge improvement in my performance and mindset. I wish I had started this coaching earlier in my journey."</p>
               <div>
-                <p className="font-bold">Jason Miller</p>
-                <p className="text-sm text-secondary font-mono">Collegiate Basketball Player</p>
+                <p className="font-bold">Marcus Johnson</p>
+                <p className="text-sm text-secondary font-mono">High School Football Athlete</p>
               </div>
             </div>
 
@@ -331,11 +331,118 @@ export default function App() {
               <div className="flex text-accent mb-6">
                 {[...Array(5)].map((_, i) => <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>)}
               </div>
-              <p className="text-primary italic mb-6 text-lg">"Working with Kenny helped me build mental discipline and stay focused on my goals. I’ve seen a huge improvement in my performance. Wish I had started this earlier."</p>
+              <p className="text-primary italic mb-6 text-lg">"Kenny completely changed the way I approach both academics and athletics. I feel more confident under pressure and better prepared to handle challenges on and off the field. This coaching has been a game-changer for me."</p>
               <div>
-                <p className="font-bold">Marcus Johnson</p>
-                <p className="text-sm text-secondary font-mono">High School Football Athlete</p>
+                <p className="font-bold">Jason Miller</p>
+                <p className="text-sm text-secondary font-mono">Collegiate Basketball Player</p>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* NEW CORE FRAMEWORKS SECTION TO EXPLAIN THE OFFER CLEARLY */}
+      <section className="py-32 bg-primary text-white relative z-10 px-6 overflow-hidden">
+        <div className="max-w-7xl mx-auto card-container relative z-10 flex flex-col xl:flex-row gap-16 xl:gap-24">
+          
+          {/* Left Column - Sticky Header */}
+          <div className="xl:w-5/12 fade-up relative">
+            <div className="xl:sticky xl:top-32">
+              <p className="text-accent mb-4 uppercase tracking-widest font-mono text-xs font-bold">Targeted Mindset Coaching</p>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-6 leading-[1.15]">
+                We help ambitious student-athletes overcome performance anxiety, overthinking, and the fear of failure.
+              </h2>
+              <p className="text-white/70 text-lg leading-relaxed mb-8">
+                Physical talent only goes so far. Our 1-on-1 coaching equips athletes with the exact mental frameworks used by pros—giving parents peace of mind and giving athletes the power to turn pressure into focus.
+              </p>
+              
+              <div className="w-12 h-1 bg-accent/30 mb-8"></div>
+              
+              <p className="text-white font-bold text-lg uppercase tracking-widest font-mono mb-2">
+                The E.S.A.P. Method
+              </p>
+              <p className="text-white/50 text-sm">
+                Inside our 10-session curriculum:
+              </p>
+            </div>
+          </div>
+          
+          {/* Right Column - The 4 Cards Grid */}
+          <div className="xl:w-7/12 grid grid-cols-1 md:grid-cols-2 gap-6">
+            {/* Phase 1: Explore */}
+            <div className="bg-[#111111] border border-white/10 rounded-[2rem] p-8 md:p-10 group hover:-translate-y-2 hover:shadow-[0_20px_50px_-15px_rgba(212,175,55,0.3)] transition-all duration-500 relative overflow-hidden card-stagger flex flex-col h-full">
+              <div className="absolute inset-0 bg-gradient-to-br from-accent/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute top-8 right-8 w-8 h-8 opacity-0 group-hover:opacity-100 transition-all duration-500 delay-100 flex items-center justify-center">
+                <div className="absolute w-full h-px bg-accent/50" />
+                <div className="absolute h-full w-px bg-accent/50" />
+                <div className="absolute w-4 h-4 border border-accent/80 rounded-full" />
+              </div>
+              
+              <span className="font-serif italic text-accent text-4xl md:text-5xl mb-4 block font-bold">E.</span>
+              <h3 className="text-2xl md:text-3xl font-bold font-sans tracking-tight mb-2 relative inline-block w-max">
+                Explore
+                <span className="absolute -bottom-1 left-0 w-0 h-px bg-gradient-to-r from-accent to-transparent group-hover:w-full transition-all duration-500" />
+              </h3>
+              <p className="text-white/70 mt-4 leading-relaxed text-sm md:text-base">
+                Identify the root cause of performance anxiety. We uncover the specific internal and external expectations that trigger pre-game nerves.
+              </p>
+            </div>
+
+            {/* Phase 2: Shift */}
+            <div className="bg-[#111111] border border-white/10 rounded-[2rem] p-8 md:p-10 group hover:-translate-y-2 hover:shadow-[0_20px_50px_-15px_rgba(212,175,55,0.3)] transition-all duration-500 relative overflow-hidden card-stagger flex flex-col h-full md:translate-y-8">
+              <div className="absolute inset-0 bg-gradient-to-bl from-accent/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute top-8 right-8 w-8 h-8 opacity-0 group-hover:opacity-100 transition-all duration-500 delay-100 flex items-center justify-center">
+                <div className="absolute w-full h-px bg-accent/50" />
+                <div className="absolute h-full w-px bg-accent/50" />
+                <div className="absolute w-4 h-4 border border-accent/80 rounded-full" />
+              </div>
+
+              <span className="font-serif italic text-accent text-4xl md:text-5xl mb-4 block font-bold">S.</span>
+              <h3 className="text-2xl md:text-3xl font-bold font-sans tracking-tight mb-2 relative inline-block w-max">
+                Shift
+                <span className="absolute -bottom-1 left-0 w-0 h-px bg-gradient-to-r from-accent to-transparent group-hover:w-full transition-all duration-500" />
+              </h3>
+              <p className="text-white/70 mt-4 leading-relaxed text-sm md:text-base">
+                Transform limiting beliefs and fear-based thoughts into powerful pre-game routines that turn nerves into aggressive, focused energy.
+              </p>
+            </div>
+
+            {/* Phase 3: Align */}
+            <div className="bg-[#111111] border border-white/10 rounded-[2rem] p-8 md:p-10 group hover:-translate-y-2 hover:shadow-[0_20px_50px_-15px_rgba(212,175,55,0.3)] transition-all duration-500 relative overflow-hidden card-stagger flex flex-col h-full">
+              <div className="absolute inset-0 bg-gradient-to-tr from-accent/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute top-8 right-8 w-8 h-8 opacity-0 group-hover:opacity-100 transition-all duration-500 delay-100 flex items-center justify-center">
+                <div className="absolute w-full h-px bg-accent/50" />
+                <div className="absolute h-full w-px bg-accent/50" />
+                <div className="absolute w-4 h-4 border border-accent/80 rounded-full" />
+              </div>
+
+              <span className="font-serif italic text-accent text-4xl md:text-5xl mb-4 block font-bold">A.</span>
+              <h3 className="text-2xl md:text-3xl font-bold font-sans tracking-tight mb-2 relative inline-block w-max">
+                Align
+                <span className="absolute -bottom-1 left-0 w-0 h-px bg-gradient-to-r from-accent to-transparent group-hover:w-full transition-all duration-500" />
+              </h3>
+              <p className="text-white/70 mt-4 leading-relaxed text-sm md:text-base">
+                Build self-worth completely independent of sports results. We teach athletes to trigger "flow state" on command to eliminate overthinking.
+              </p>
+            </div>
+
+            {/* Phase 4: Perform */}
+            <div className="bg-[#111111] border border-white/10 rounded-[2rem] p-8 md:p-10 group hover:-translate-y-2 hover:shadow-[0_20px_50px_-15px_rgba(212,175,55,0.3)] transition-all duration-500 relative overflow-hidden card-stagger flex flex-col h-full md:translate-y-8">
+              <div className="absolute inset-0 bg-gradient-to-tl from-accent/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute top-8 right-8 w-8 h-8 opacity-0 group-hover:opacity-100 transition-all duration-500 delay-100 flex items-center justify-center">
+                <div className="absolute w-full h-px bg-accent/50" />
+                <div className="absolute h-full w-px bg-accent/50" />
+                <div className="absolute w-4 h-4 border border-accent/80 rounded-full" />
+              </div>
+
+              <span className="font-serif italic text-accent text-4xl md:text-5xl mb-4 block font-bold">P.</span>
+              <h3 className="text-2xl md:text-3xl font-bold font-sans tracking-tight mb-2 relative inline-block w-max">
+                Perform
+                <span className="absolute -bottom-1 left-0 w-0 h-px bg-gradient-to-r from-accent to-transparent group-hover:w-full transition-all duration-500" />
+              </h3>
+              <p className="text-white/70 mt-4 leading-relaxed text-sm md:text-base">
+                Apply these mental tools in simulated competition. We build resilience and repeatable emotional control for ultimate game-day success.
+              </p>
             </div>
           </div>
         </div>
@@ -385,11 +492,15 @@ export default function App() {
              
              <div className="space-y-12 md:space-y-24 card-container relative">
                 {[
-                  { year: "2022", text: "Served 600+ with the launch of the Money Smart Financial Literacy" },
-                  { year: "2023", text: "Youth Humanitarian Award (KIEDC)" },
-                  { year: "2023", text: "JSU Black Alumni Trailblazer Award" },
-                  { year: "2024", text: "Marquis Who's Who Honoree" },
-                  { year: "2024", text: "Completed (2) Nationwide Speaking Tours" }
+                  { year: "2002-06", text: "Student Athlete (Jacksonville State University - Football)" },
+                  { year: "2007", text: "Professional Athlete (Jacksonville Jaguars)" },
+                  { year: "2010", text: "Established MasterMinds Music Group (Music Publishing & Artist Management)" },
+                  { year: "2011", text: "Joined Federal Agency during Obama Administration" },
+                  { year: "2014", text: "Earned Commission as a Financial Risk Management Examiner" },
+                  { year: "2014", text: "Earned CPA Certification & Established Brown Accounting Professionals" },
+                  { year: "2019", text: "Established Mindset Coaching Practice" },
+                  { year: "2020", text: "Created the E.S.A.P Leadership and Personal Development Coaching Program" },
+                  { year: "2020", text: "Founded Vibe Tribe University" }
                 ].map((item, i) => (
                   <div key={i} className="flex flex-row items-center w-full fade-up group">
                      
@@ -449,21 +560,21 @@ export default function App() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 card-container">
             {[
               {
-                title: "High School (Ages 14-18)",
+                title: "High School Athletes (Ages 14-18)",
                 img: "/3W7A0922.JPG-1.webp",
-                desc: "Focusing on building a foundation of mental resilience and preparing for the next level.",
+                desc: "Focusing on building a foundation of mental resilience and preparing student-athletes for the next level.",
                 points: ["Performance & Mental Resilience", "Confidence & Self-Belief", "Emotional Intelligence", "Time Management", "Recruiting Prep"]
               },
               {
-                title: "Collegiate Students (18+)",
+                title: "Collegiate Athletes (18+)",
                 img: "/3W7A0245.JPG-1.webp",
-                desc: "Advanced training for athletes facing increased competition and high-level pressure.",
+                desc: "Advanced training for student-athletes facing increased competition and high-level pressure.",
                 points: ["Advanced Performance Psychology", "Stress & Anxiety Management", "Grit & Perseverance", "Identity Beyond Sports", "Professional Development"]
               },
               {
-                title: "Team & Group Workshops",
+                title: "Team & Group Workshops for Athletes",
                 img: "/125-1.webp",
-                desc: "Strengthen the collective mental game and establish a high-performance team culture.",
+                desc: "Strengthen the collective mental game and establish a high-performance culture for your student-athletes.",
                 points: ["One-on-One Private Assessments", "Team Mindset Workshops", "In & Off-Season Programs", "Trust & Communication", "Performance Analytics"]
               }
             ].map((tier, idx) => (
@@ -498,7 +609,7 @@ export default function App() {
           <p className="text-2xl md:text-4xl text-primary font-medium leading-tight tracking-tight">
             "Most programs focus exclusively on physical conditioning. <br/>
             <span className="font-serif italic text-4xl md:text-6xl text-primary block mt-6">
-              We focus on cultivating an <span className="text-accent underline decoration-2 underline-offset-8">impenetrable mindset.</span>
+              We focus on cultivating an <span className="text-accent underline decoration-2 underline-offset-8">impenetrable mindset.</span>"
             </span>
           </p>
           <div className="mt-12 w-24 h-px bg-primary/20 mx-auto"></div>

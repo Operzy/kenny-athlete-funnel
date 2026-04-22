@@ -20,6 +20,15 @@ export default {
       },
       boxShadow: {
         'glow': '0 0 40px -10px rgba(212, 175, 55, 0.4)',
+      },
+      animation: {
+        'marquee': 'marquee 30s linear infinite',
+      },
+      keyframes: {
+        marquee: {
+          '0%': { transform: 'translateX(0%)' },
+          '100%': { transform: 'translateX(-50%)' },
+        }
       }
     },
   },

@@ -631,12 +631,8 @@ export default function App() {
           </MagneticButton>
         </div>
 
-        <div className="w-full max-w-6xl border-t border-white/10 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center gap-4 z-10">
-          <div className="text-white/50 text-sm font-mono tracking-widest flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
-            SYSTEM OPERATIONAL
-          </div>
-          <p className="text-white/40 text-sm">© {new Date().getFullYear()} Kenny Brown Mindset Coaching. All Rights Reserved.</p>
+        <div className="w-full max-w-6xl border-t border-white/10 pt-8 mt-8 flex flex-col items-center justify-center gap-4 z-10">
+          <p className="text-white/40 text-sm text-center">© {new Date().getFullYear()} Kenny Brown Mindset Coaching. All Rights Reserved.</p>
         </div>
       </footer>
 
